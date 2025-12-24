@@ -75,9 +75,9 @@ todos = JSON.parse(localStorage.getItem('todos')) || [];
 
 No installation or build process required.
 
-## 🌐 Live Demo
+##  Live Demo
 
-🔗 **Live Demo**: [View on GitHub Pages](https://YOUR_USERNAME.github.io/js-todo-list-final/)
+ **Live Demo**: [View on GitHub Pages](https://Alirezaanorouzi.github.io/js-todo-list-final/)
 
 Hosted on GitHub Pages. Can also be hosted on Netlify, Vercel, or any static hosting service.
 
