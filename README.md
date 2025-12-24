@@ -17,14 +17,14 @@ A professional Todo List application built with vanilla JavaScript, HTML5, and B
 **Clear All Completed** - Remove all completed todos with one click
 **Statistics** - Shows completion count (e.g., "5/10 completed") using reduce
 
-##  Technologies
+## Technologies
 
- HTML5, CSS3, JavaScript (ES6+)
+HTML5, CSS3, JavaScript (ES6+)
 Bootstrap 5.3.0
 LocalStorage API
 Modern JS: Arrow functions, map/filter/reduce, spread operator, let/const
 
-##  Files
+## Files
 
 ```
 ├── index.html    # Main HTML with Bootstrap CDN and styles
@@ -32,7 +32,7 @@ Modern JS: Arrow functions, map/filter/reduce, spread operator, let/const
 └── README.md     # This file
 ```
 
-##  Usage
+## Usage
 
 1. **Add Task**: Type and press Enter or click "Add Task"
 2. **Complete**: Click "Done" button
@@ -42,7 +42,7 @@ Modern JS: Arrow functions, map/filter/reduce, spread operator, let/const
 6. **Dark Mode**: Click toggle button (top-right)
 7. **Clear Completed**: Click "Clear Completed" button
 
-##  Key Code Features
+## Key Code Features
 
 Uses `createElement` (not innerHTML) for DOM manipulation
 Array methods: `map`, `filter`, `reduce`
@@ -50,11 +50,11 @@ Event handling: `addEventListener` for clicks, keypress, dblclick, blur
 LocalStorage for persistence
 Modern JavaScript practices (arrow functions, no var, spread operator)
 
-##  Browser Support
+## Browser Support
 
 Works on all modern browsers (Chrome, Firefox, Safari, Edge) that support ES6+ and localStorage.
 
-##  Implementation Details
+## Implementation Details
 
 **Data Structure**: `{ id: Date.now(), text: string, completed: boolean }`
 
@@ -75,9 +75,9 @@ todos = JSON.parse(localStorage.getItem('todos')) || [];
 
 No installation or build process required.
 
-##  Live Demo
+## Live Demo
 
- **Live Demo**: [View on GitHub Pages](https://Alirezaanorouzi.github.io/js-todo-list-final/)
+**Live Demo**: [View on GitHub Pages](https://Alirezaanorouzi.github.io/js_todo_list_final/)
 
 Hosted on GitHub Pages. Can also be hosted on Netlify, Vercel, or any static hosting service.
 
